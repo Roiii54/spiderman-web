@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KESTREL | Rooftop Runner</title>
+  <meta name="description" content="KESTREL — an original rooftop-hero story. A cinematic landing page built with pure HTML and CSS.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  <header class="nav">
+    <a class="nav__logo" href="#home">KEST<span>R</span>EL</a>
+    <nav class="nav__links" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#story">Story</a>
+      <a href="#characters">Characters</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+
+   
+    <section class="hero" id="home">
+      <div class="hero__sky"></div>
+      <div class="hero__skyline hero__skyline--far"></div>
+      <div class="hero__skyline hero__skyline--near"></div>
+      <div class="hero__overlay"></div>
+
+      <div class="hero__content">
+        <p class="eyebrow">A Skyline Original</p>
+        <h1 class="hero__title">
+          The city never sleeps.<br>
+          <span class="accent">Neither does she.</span>
+        </h1>
+        <p class="hero__text">
+          By day, Ren Okafor delivers parcels across a sprawling neon metropolis.
+          By night, she runs the rooftops as KESTREL, guarding the streets
+          nobody else is watching.
+        </p>
+        <div class="hero__buttons">
+          <a class="btn btn--primary" href="#story">Explore the Story</a>
+          <a class="btn btn--ghost" href="#characters">Discover More</a>
+        </div>
+      </div>
+
+      <div class="hero__emblem" aria-hidden="true">
+        <div class="emblem__ring emblem__ring--outer"></div>
+        <div class="emblem__ring emblem__ring--mid"></div>
+        <div class="emblem__core"></div>
+        <div class="emblem__wing emblem__wing--left"></div>
+        <div class="emblem__wing emblem__wing--right"></div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">Scroll</div>
+    </section>
+
+    
+    <section class="section story" id="story">
+      <div class="container story__grid">
+        <div class="story__visual" aria-hidden="true">
+          <div class="story__frame">
+            <div class="story__moon"></div>
+            <div class="story__tower story__tower--a"></div>
+            <div class="story__tower story__tower--b"></div>
+            <div class="story__tower story__tower--c"></div>
+            <div class="story__line"></div>
+          </div>
+        </div>
+
+        <div class="story__text">
+          <p class="eyebrow">The Story</p>
+          <h2 class="heading">The neighborhood<br>courier hero.</h2>
+          <span class="underline"></span>
+          <p>
+            Ren Okafor never wanted a cape. She wanted rent money and a faster
+            route home. Then a failed prototype from a rooftop lab left her with
+            uncanny balance, quick reflexes and a hunger for heights.
+          </p>
+          <p>
+            Now the courier who knows every alley, fire escape and skylight is the
+            city's quietest guardian. She is part athlete, part detective, and
+            always one block ahead of trouble.
+          </p>
+          <ul class="stats">
+            <li><strong>212</strong><span>Rooftops mapped</span></li>
+            <li><strong>03:00</strong><span>Shift starts</span></li>
+            <li><strong>1</strong><span>Rule: no one left behind</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+   
+    <section class="section characters" id="characters">
+      <div class="container">
+        <p class="eyebrow eyebrow--center">The Cast</p>
+        <h2 class="heading heading--center">Faces of the skyline</h2>
+        <span class="underline underline--center"></span>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card__image card__image--ren"><span>R</span></div>
+            <div class="card__body">
+              <h3>Ren Okafor</h3>
+              <p class="card__role">Kestrel</p>
+              <p>A night-shift courier with perfect balance and a stubborn sense of duty.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__image card__image--dax"><span>D</span></div>
+            <div class="card__body">
+              <h3>Dax Moreau</h3>
+              <p class="card__role">The Engineer</p>
+              <p>Ren's best friend and gadget wizard, forever rebuilding the grapple line.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__image card__image--ivy"><span>I</span></div>
+            <div class="card__body">
+              <h3>Ivy Lindqvist</h3>
+              <p class="card__role">The Reporter</p>
+              <p>A sharp-eyed journalist who follows the city's strangest stories to the roof.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__image card__image--static"><span>S</span></div>
+            <div class="card__body">
+              <h3>Static</h3>
+              <p class="card__role">The Rival</p>
+              <p>A power-grid saboteur who turns every blackout into a stage.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+   
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <p class="eyebrow eyebrow--center">Gallery</p>
+        <h2 class="heading heading--center">Moments above the city</h2>
+        <span class="underline underline--center"></span>
+
+        <div class="grid">
+          <figure class="tile tile--wide tile--dusk">
+            <figcaption>Golden Hour Run</figcaption>
+          </figure>
+          <figure class="tile tile--tall tile--neon">
+            <figcaption>Neon Alley</figcaption>
+          </figure>
+          <figure class="tile tile--storm">
+            <figcaption>Storm Front</figcaption>
+          </figure>
+          <figure class="tile tile--ember">
+            <figcaption>Ember Sky</figcaption>
+          </figure>
+          <figure class="tile tile--wide tile--night">
+            <figcaption>Midnight Crossing</figcaption>
+          </figure>
+          <figure class="tile tile--aurora">
+            <figcaption>Aurora Rooftop</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+   
+    <section class="quote" id="about">
+      <div class="quote__glow" aria-hidden="true"></div>
+      <div class="container quote__inner">
+        <span class="quote__mark" aria-hidden="true">&ldquo;</span>
+        <blockquote class="quote__text">
+          Every rooftop is a promise that someone is still looking out.
+        </blockquote>
+        <p class="quote__author">&mdash; Ren Okafor</p>
+        <p class="quote__note">
+          KESTREL is an original fictional world, designed as a showcase of
+          modern, framework-free HTML5 and CSS3.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a class="nav__logo" href="#home">KEST<span>R</span>EL</a>
+      <nav class="footer__links" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#story">Story</a>
+        <a href="#characters">Characters</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+      </nav>
+      <p class="footer__copy">&copy; 2026 Kestrel. An original fictional work.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
